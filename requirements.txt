@@ -1,0 +1,6 @@
+customtkinter
+pyttsx3
+pygame
+onnxruntime
+piper-tts
+requests

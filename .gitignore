@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+.env
+
+# TTS Output
+output.wav
+*.wav
+
+# Neural Models (Large Files)
+*.onnx
+*.onnx.json
+
+# IDEs
+.vscode/
+.idea/
+
+# Temporary Research Scripts
+inspect_*.py
+test_*.py
+download_models.py
